@@ -33,8 +33,10 @@ Overview of clustering methods
    :target: ../auto_examples/cluster/plot_cluster_comparison.html
    :align: center
    :scale: 50
+.. note::
+   Click the image to view the full example.
 
-   A comparison of the clustering algorithms in scikit-learn
+A comparison of the clustering algorithms in scikit-learn
 
 
 .. list-table::
